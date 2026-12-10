@@ -8,6 +8,20 @@ what happened, why it mattered, and what the monitors heard. The home page
 moves to the next day at midnight. Live at
 **https://internetarchivecanada.github.io/fbis-this-day/**.
 
+**This is the development repository.** The archive.org index
+(`data/issues.json`), the candidate events (`candidates/`), their OCR
+verification (`verified/`), the build scripts (`tools/`) and the drafting
+notes (`docs/`) live only here, along with the design/security/
+accessibility check reports. The published website — the pages, script,
+stylesheet, images, fonts and built `data/` files, with nothing else — lives
+in [`Robin-IA/fbis-this-day`](https://github.com/Robin-IA/fbis-this-day) and
+its mirror,
+[`internetarchivecanada/fbis-this-day`](https://github.com/internetarchivecanada/fbis-this-day)
+(whose GitHub Pages serves the live site). After a change here that touches
+a published file, copy the rebuilt pages/script/stylesheet/images/fonts/
+`data/` across to those two repos and push — there is no publish script for
+this yet, it's done by hand.
+
 ## What it does
 
 Each day shows one event that happened on that date in some year between
@@ -112,11 +126,20 @@ passing for code validity, security and WCAG 2.2 Level AA. The report is
 each page's footer carries the dated statement. Re-run the checker after
 any change to the pages.
 
-## Source and mirror
+## Source and published repositories
 
-Developed at `Robin-IA/fbis-this-day`; published from the public mirror
-`internetarchivecanada/fbis-this-day`, whose GitHub Pages serves the site.
+Developed here, at `Robin-IA/fbis-this-day-dev` (renamed from
+`fbis-this-day` on 2026-12-10, when the published website split out into
+its own repositories, below).
+
+| Repository | What it is |
+| --- | --- |
+| [`Robin-IA/fbis-this-day`](https://github.com/Robin-IA/fbis-this-day) | Robin-IA's copy of the published website |
+| [`internetarchivecanada/fbis-this-day`](https://github.com/internetarchivecanada/fbis-this-day) | The live mirror — its GitHub Pages serves the site at the linked URL above |
 
 ## Feedback
 
-robin.fay@archive.org, subject *Explorer Feedback: FBIS This Day*.
+robin.fay@archive.org, subject *Explorer Feedback: FBIS This Day*. Want to
+collaborate on the project, report a factual problem with an entry, or ask
+a question about the code? Open an issue here — Robin Fay maintains this
+repository.
